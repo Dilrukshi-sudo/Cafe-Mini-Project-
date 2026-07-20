@@ -1,9 +1,9 @@
-# CTRL-ALT-ELITE
+# ☕ Cafe Management System
 Welcome to the CAFE-Mini-Project!
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Project background
-The purpose of this project is to build a command line interface (CLI) cafe app (CTRL-ALT-ELITE-CAFE) in a busy business district. 
+The purpose of this project is to build a command line interface (CLI) cafe app (☕ Cafe Management System) in a busy business district. 
 The cafe offers homemade lunches and drinks, and the client needs a simple but functional system to help manage products, couriers and customer orders. 
 
 The project was developed during the Data Engineering Bootcamp with Generation. 
